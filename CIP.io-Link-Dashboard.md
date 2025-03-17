@@ -250,6 +250,10 @@ The following is a list of the coumn headers and what they represent:
 
 ## Meters
 
+The Meters page, by default, is not fed any data (the meters show nothing). The page can be disabled in the CSMSM settings page.
+
+If you wish to display meter information on this page, it is up to the end users to feed values to each component on the page from a custom page, most likely feeding it values read from MQTT or directly from the meters themselves (via Modbus?). More information on how to do this is in the custom configuration section of this wiki.
+
 [[images/CL_Meters3.png]]
 
 ## Settings

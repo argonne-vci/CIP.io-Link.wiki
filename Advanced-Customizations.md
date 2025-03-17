@@ -70,7 +70,7 @@ There are several Node-Red global context that you can take advantage of in your
 
 ### ModbusTCP
 
-[[images/CL_Modbus_flow.png]]
+[[images/CL_NR_Modbus_flows.png]]
 [[images/CL_NR_Modbustcp_Settings.png]]
 
 ### Grafana

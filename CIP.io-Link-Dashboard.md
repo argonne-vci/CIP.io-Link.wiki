@@ -49,8 +49,16 @@ Next is the list of EVSEs. The columns include:
 | Amps | This is the Amps (per connector) the EVSE is capable of |
 | Ports | The number of connectors / ports the EVSE has |
 | p/w | Indicates if the EVSE has a set password needed to connect to the CSMS |
-| lat | Latitude (optional.. only needed for map display) |
-| lon | Longitude (optional.. only needed for map displa.. only needed for map displayy) |
+| lat | Latitude (optional: only needed for map display) |
+| lon | Longitude (optional: only needed for map displayy) |
+| Heart Icon | Will display a grey broken heart if EVSE is not connected, breen heart if it is communicating |
+| Action | See next table |
+
+| Icon | Action |
+| -------- | -------- |
+| Square Grid | Only shown if EVSE is online. Opens OCPP Command dialog |
+| Pencil Icon | This allows you to edit an the EVSE |
+| Trash Icon | This will allow you to remove/delete the EVSE from the list |
 
 [[images/CL_EVSEs.png]]
 [[images/CL_EditEVSE.png]]

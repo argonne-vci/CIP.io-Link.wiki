@@ -221,6 +221,7 @@ The following is a list of the coumn headers and what they represent:
 | EVSE | The EVSE that the message is from or to |
 | CMD | The OCPP 1.6 message request, or <response> if it is in response to a request |
 | OCPP Message | The actual data part of the message |
+
 [[images/CL_OCPPLog.png]]
 
 ## EVSE Configuration

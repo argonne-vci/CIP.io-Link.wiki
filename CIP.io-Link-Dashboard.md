@@ -208,6 +208,19 @@ Following the meter values is a set of graphs that display the meter values over
 
 ## OCPP Logs
 
+This page will display recent OCPP logs. This is a log of OCPP commands going back and forth between the CSMS and each EVSE. The list is sorted by the most recent log first by default, but you can click on some of the column headers to sort by that column. The list is paged, so if you have more logs than the "Items per page" setting at the bottom of the list, you will need to navigate using the < and > buttons at the bottom of the list to see the rest of the logs.
+
+At the top of the page is a grey area labeled "Options". Here you can turn on or off response messages, Heartbeat message, and set how far back in time you wish for the log file to display items. By default, it shows the last 5 minutes, but can range as far back as 30 days.
+
+The following is a list of the coumn headers and what they represent:
+
+| column | about |
+| --------- | -------- |
+| Time | The time that the was received or sent|
+| Origin | This will be either CS (EVSE) or CSMS, depending one which created the message |
+| EVSE | The EVSE that the message is from or to |
+| CMD | The OCPP 1.6 message request, or <response> if it is in response to a request |
+| OCPP Message | The actual data part of the message |
 [[images/CL_OCPPLog.png]]
 
 ## EVSE Configuration

@@ -117,7 +117,40 @@ This dialog is accessible by clicking the square grid icon in the "Actions" colu
 
 ## Drivers
 
+This is the page where you configure the "driver" who are allowed to use the EVSEs. Actually, this is where you will be adding unique Tag IDs to the system. The Tag ID is the unique identifier that the EVSE will use to identify the driver. The Tag ID is typically an RFID card or key fob.
+
+In the case where you want to allow anyone to use the EVSE without a Tag ID, you can add a "default" driver. This driver will be used when the EVSE is set up in "free-vend" mode and will send the same Tag ID defined on the EVSE for every transaction. Unlike the option in the CIP.io-Link settings for "Free-Vend" mode, this will allow you to have a different Tag ID for each EVSE, and therefore some EVSEs can require Tag IDs, while others allow free vending.
+
+This page is similar to the EVSE page. At the top is a grey "Action" section with a refresh and "Add New" button. Next is a search box to filter the list of drivers. The list of drivers is displayed below the search box. Similarly there is a search box that allows you to filter the listed drivers/tags on name or Tag ID.
+
+The Driver List has the following columns:
+
+| column | about |
+| --------- | -------- |
+| Name | A name that helps identify the tagId. Can be a drivers name or whatever you want |
+| Tag | This is the tagId. It must be unique and is used to identify the driver in the system. |
+| Expires | If set, the date that the tagId will expire and be rejected if used |
+| Enabled | Must be enabled to be used. Disabled tags will be rejected regardless of expiration date |
+| Action Icons | See next table |
+
+| Icon | Action |
+| -------- | -------- |
+| Pencil Icon | This allows you to edit a driver/tagId |
+| Trash Icon | This will allow you to remove/delete a tag from the list |
+
 [[images/CL_TagInfo.png]]
+
+### Add/Update TagInfo dialog
+
+This dialog is displayed for updating existing or adding a new Driver/TagId. The fields are as follows:
+
+| Field | Explaination |
+| -------- | -------- |
+| Account Name | This is the name given to the TagId. |
+| Tag ID | This is a unique Identifier for the entry. It can be number or alphanumeric string (no spaces) |
+| Expiration | THis field lets you enter a date at which time the TagID will become invalid. Optional |
+| Enabled | Click this checkbox to make the TagID usable. Uncheck it to disabled the use of the tag |
+
 [[images/CL_EditTagInfo.png]]
 
 ## Transactions

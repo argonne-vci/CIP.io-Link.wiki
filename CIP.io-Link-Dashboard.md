@@ -173,10 +173,38 @@ The Transactions List has the following columns:
 | EVSE | The EVSE that the transaction occurred on |
 | Conn | The port or connector that the transaction occurred on |
 | Meter | The meter value at the start or end of the transaction |
-| View | Clicking on this "eye" icon takes you to the transaction details dispaly |
+| View | Clicking on this "eye" icon takes you to the transaction details display |
 
 [[images/CL_Transactions.png]]
+
+### Transaction Detail
+
+This page will display the meter values, transaction details, and charts for the selected transaction.
+
+At the top of the page is a large blue button labeled "Return to Transaction List". This is a quick way to go back to the list of all transactions that brought you to this page.
+
+Next is the actual Transaction ID of the session you are viewing. This is followed by the EVSE and Connector that the transaction occurred on. The start and end meter values of the transaction are displayed next. The total energy consumed during the transaction is displayed next, and finally the TagId for the session.
+
+Next is the list of all the MeterValue messages that occurred while the transaction occurred. The list displays what may be a subset of values returned in the MeterValue message. Some items such as Temperature or multi-phase value readings are not displayed. The list has the following columsn:
+
+.
+
+| column | about |
+| --------- | -------- |
+| Time | The time that the meter value was taken |
+| Current(A) | Current in amps |
+| Volts(V) | Voltage in volts |
+| Power(kW) | Power in kilowatts |
+| Energy(kWh) | Energy in kilowatt hours |
+| SOC(%) | State of Charge in percent (only available for DC Fast Charging) |
+
 [[images/CL_TransactionDetail.png]]
+
+## Transaction Graphs
+
+Following the meter values is a set of graphs that display the meter values over time. The graphs are updated every 5 seconds.
+
+[[images/TransactionGraphs.png]]
 
 ## OCPP Logs
 

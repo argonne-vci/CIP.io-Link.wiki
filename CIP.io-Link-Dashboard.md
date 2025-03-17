@@ -34,6 +34,8 @@ This map will display a marker to represent any EVSE that is configured with its
 
 This is the page where you will configure the EVSEs that will be allowed to connect to your CSMS. Unless you have an entry on this page for an EVSE, it will be denied a connection.
 
+### EVSE List
+
 The page main display is a list of all the EVSEs you have configured. If you have more EVSEs than the "Items per page" setting at the bottom of the list, you will need to navigate using the < and > buttons at the bottom of the list to see the rest of the EVSEs.
 
 At the top of the list is a grey section labeled "Actions". On the left are two action buttons. The first is the refresh button used to refresh the list of EVSEs if you feel the data has become stale, and the second is a button to add a new EVSE to the list.
@@ -52,7 +54,7 @@ Next is the list of EVSEs. The columns include:
 | lat | Latitude (optional: only needed for map display) |
 | lon | Longitude (optional: only needed for map displayy) |
 | Heart Icon | Will display a grey broken heart if EVSE is not connected, breen heart if it is communicating |
-| Action | See next table |
+| Action Icons | See next table |
 
 | Icon | Action |
 | -------- | -------- |
@@ -61,6 +63,33 @@ Next is the list of EVSEs. The columns include:
 | Trash Icon | This will allow you to remove/delete the EVSE from the list |
 
 [[images/CL_EVSEs.png]]
+
+The "Types" column will try to interpret your entry and display it as a "pill" in that column.
+The following are the types that CIP.io-Link interprets:
+
+- L1 - Level 1
+- L2 - Level 2
+- DCFC - DC Fast Charger
+- XFC - eXtreme Fast Charger
+- SIM - Simulator
+
+**NOTE:** **This is currently only used for display and sorting purposes and is not used to make any business logic in the CSMS.**
+
+## Add/Update EVSE dialog
+
+This dialog is displayed for updating existing or adding a new EVSE. The fields are as follows:
+
+| Field | Explaination |
+| -------- | -------- |
+| ChargeBox ID | This is the name given to the EVSE. It must be unique and is used to identify the EVSE in the system. |
+| Type | This gives an indication of the type of EVSE. Defined types in CIP.io-Link are L1, L2, DCFC, XFC, and SIM |
+| Connectors | The number of ports/connectors on this EVSE. |
+| Amperage | The number of Amps the EVSE is capable of. |
+| Password | If the EVSE requires a password to connect, enter it here. |
+| latitude | Lattitude coordinate of the EVSE if you wish to display it on the map |
+| longitude | Longitude coordinate of the EVSE if you wish to display it on the map |
+| Group | Currently unused. For future use |
+
 [[images/CL_EditEVSE.png]]
 [[images/CL_SendOCPPMsg.png]]
 

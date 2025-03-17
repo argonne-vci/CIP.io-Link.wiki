@@ -12,7 +12,7 @@ All CIP.io-Link flows are stored in the `flows` subdirectory in the node-red fol
 
 CIP.io-Link also "locks" all of its flows in the Node-Red editor to prevent accidental editing. If you need to edit or view the context of a flow, you can unlock it by . This will allow you to edit the flow, but you will need to re-lock it after editing.
 
-[[images/CL_NR_Unlock]]
+[[images/CL_NR_Unlock.png]]
 
 ### Global Context
 

@@ -264,6 +264,7 @@ The folowing is a list of the settings and what they do:
 | --------- | -------- |
 | **Site** | |
 | Show Home Page Banner | Show or hide the banner on the home page |
+| Show Home Page Map | Show or hide the Map on the home page |
 | Show Meters Page | SHow or hide the Meters Tab |
 | Banner URL | The location of the banner graphic to display |
 | Max Load Limit | Used by the defulat Smart Charge Management as a limit |
@@ -281,7 +282,6 @@ CIP.io-Link/node-red/assets/
 
 CIP.io-Link installs with 3 basic banners, but feel free to add your own.
 
-[[images/CL_Settings2.png]]
 [[images/CL_Settings.png]]
 
 ## Info

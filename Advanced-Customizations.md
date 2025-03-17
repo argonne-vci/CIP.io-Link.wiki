@@ -1,5 +1,15 @@
 # Advanced CIP.io-Link Customizations
 
+You may wish to add your own functionality or alter some of CIP.io-Link's behavior. This document will guide you through some of the more advanced customizations that are possible.
+
+This wiki documentation assumes you are familiar with such things as Node-Red flow editing. It is not the intenstion of this document to be a programming tutorial. Edit or adding fucntionality to CIP.io-Link will require some programming knowledge.
+
+You can get to the Node-Red editor by pointing your browser at:
+
+```
+http://<host ip address>:1880
+```
+
 ## Adding Node-Red Flows
 
 In order to keep your local customization of CPI.io-Link separate from official repository updates, CIP.io-Link utilizes a 3rd party Node-Red plugin called [Flow Manager](https://www.npmjs.com/package/node-red-contrib-flow-manager). Flow manager breaks up the usual monolithic `flows.json` file into individual flow files that can be easily managed and updated.

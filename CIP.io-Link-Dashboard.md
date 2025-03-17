@@ -91,7 +91,29 @@ This dialog is displayed for updating existing or adding a new EVSE. The fields 
 | Group | Currently unused. For future use |
 
 [[images/CL_EditEVSE.png]]
+
+### Send OCPP Message dialog
+
+This dialog is accessible by clicking the square grid icon in the "Actions" column of the EVSE list. It is only available if the EVSE is online. It allows you to send an OCPP message to the EVSE. The fields are as follows:
+
+- Unlock Connector
+- Lock Connector
+- Remote Start Transaction - You will need to enter the connector and TagId for the session
+- Remote Stop Transaction - You will need to pick the transaction to stop.
+- Trigger Message - This will send a trigger message to the EVSE.
+  - BootNotification
+  - StatusNotification
+  - MeterValues
+  - Heartbeat
+  - DiagnosticsStatusNotification
+  - FirmwareStatusNotification
+- Clear Cache - This will clear the cache of the EVSE
+- Soft Reset
+- Hard Reset
+
 [[images/CL_SendOCPPMsg.png]]
+
+[[images/CL_TriggerMsg.png]]
 
 ## Drivers
 

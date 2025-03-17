@@ -20,6 +20,8 @@ The CIP.io-Link setup/install collects information from the user regarding prefe
 
 For example, when configuring the MQTT server node, the credentials for the user and password are picked up by the environment variables `CIPIO_USER` and `CIPIO_PW`. The user can change the MQTT server credentials by changing the environment variables and restarting the Node-Red container. However, it is recommended that you just use the already defined servers such as "CIPio MQTT Broker" and InfluxDB "cipio.link", etc.
 
+Refer to the Node-Red documentation regarding using environment variable in place string and other parameters.
+
 [[images/CL_MQTT_Broker_Security.png]]
 
 You can find the environment variables passed into the Node-Red container by examining the "compose.yaml" file in the root of the CIP.io-Link folder
@@ -56,13 +58,19 @@ There are several Node-Red global context that you can take advantage of in your
 | CSMS:ShowMeters | settings defined show/hide Meters tab (true/false) |
 | CSMS:Req_Map | javascript Map of OCPP Request function overrides |
 
-## Overriding OCPP Reqests from EVSEs
+## Overriding OCPP Requests from the EVSEs
+
+[[images/CL_NR_SCM_Algo.png]]
 
 ## Other Tools
 
 ### ModbusTCP
 
+[[images/CL_NR_Modbustcp_Settings.png]]
+
 ### Grafana
 
 ### MQTT
+
+[[images/CL_MQTT.png]]
 

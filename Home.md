@@ -10,8 +10,9 @@ Its main focus is to act as a easily deployable Charge Station Management System
 ## :link: Quick Links
 
 - [:link: Installation](https://github.com/Argonne-National-Laboratory/CIP.io-Link/wiki/Installation)
-- [CIP.io-Link Dashboard](https://github.com/Argonne-National-Laboratory/CIP.io-Link/wiki/CIP.io-Link-Dashboard)
-- [Advanced Customization]()
+- [:link: CIP.io-Link Dashboard](https://github.com/Argonne-National-Laboratory/CIP.io-Link/wiki/CIP.io-Link-Dashboard)
+- [:link: Advanced Customization]()
+
 ## :key: Key Features
 
 ### Open Source Software  
@@ -77,4 +78,3 @@ Web Reference | Docker Hub Reference
 [ValKey](https://www.valkey.io) | [ValKey](https://hub.docker.com/r/valkey/valkey)
 [Mosquitto](https://mosquitto.org/) | [Mosquitto](https://hub.docker.com/_/eclipse-mosquitto)
 [Portainer](https://www.portainer.io) | [Portainer](https://hub.docker.com/r/portainer/portainer-ce)
-

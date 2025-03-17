@@ -187,8 +187,6 @@ Next is the actual Transaction ID of the session you are viewing. This is follow
 
 Next is the list of all the MeterValue messages that occurred while the transaction occurred. The list displays what may be a subset of values returned in the MeterValue message. Some items such as Temperature or multi-phase value readings are not displayed. The list has the following columsn:
 
-.
-
 | column | about |
 | --------- | -------- |
 | Time | The time that the meter value was taken |

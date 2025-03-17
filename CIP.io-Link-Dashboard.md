@@ -14,6 +14,8 @@ This is the dashboard home page. The layout is similar to other dashboards that 
 
 There is a "hamburger" menu in the upper left corner of the page that can be used to collapse or expand the labels of the tabs along the left hand side of the dashbord.
 
+At the top of the home page you'll see a banner. This banner can be disabled or customized with your own banner in the CIP.io-Link settings section.
+
 [[images/CL_Home2.png]]
 
 ### The current load graph
@@ -29,6 +31,26 @@ This map will display a marker to represent any EVSE that is configured with its
 [[images/CL_Map.png]]
 
 ## EVSEs
+
+This is the page where you will configure the EVSEs that will be allowed to connect to your CSMS. Unless you have an entry on this page for an EVSE, it will be denied a connection.
+
+The page main display is a list of all the EVSEs you have configured. If you have more EVSEs than the "Items per page" setting at the bottom of the list, you will need to navigate using the < and > buttons at the bottom of the list to see the rest of the EVSEs.
+
+At the top of the list is a grey section labeled "Actions". On the left are two action buttons. The first is the refresh button used to refresh the list of EVSEs if you feel the data has become stale, and the second is a button to add a new EVSE to the list.
+
+Next is the search box. Entering text here will filter the list shown based on if the text you enter is found in one of the searchable columns (name, type, amps)
+
+Next is the list of EVSEs. The columns include:
+
+| column | about |
+| --------- | -------- |
+| ChargeBoxId | This is the name given to the EVSE. It must be unique and is used to identify the EVSE in the system. |
+| Type | This gives an indication of the type of EVSE. Defined types in CIP.io-Link are L1, L2, DCFC, XFC, and SIM |
+| Amps | This is the Amps (per connector) the EVSE is capable of |
+| Ports | The number of connectors / ports the EVSE has |
+| p/w | Indicates if the EVSE has a set password needed to connect to the CSMS |
+| lat | Latitude (optional.. only needed for map display) |
+| lon | Longitude (optional.. only needed for map displa.. only needed for map displayy) |
 
 [[images/CL_EVSEs.png]]
 [[images/CL_EditEVSE.png]]

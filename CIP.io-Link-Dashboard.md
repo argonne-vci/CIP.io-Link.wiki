@@ -275,9 +275,11 @@ The folowing is a list of the settings and what they do:
 :note: The Banner URL can either be a graphic file found locally in CIP.io-Link or a URL to a graphics file. You can save your own banner graphics files in the local folder and load it. The banner will be displayed at the top of the home page.
 WHen CIP.io-Link installs, it sets up a "public" folder in Node-Red that Node-Red can access. The folder is located:
 
-- :folder: CIP.io-Link
-  - :folder: Node-Red
-    - :folder: assets
+```
+CIP.io-Link/node-red/assets/
+```
+
+CIP.io-Link installs with 3 basic banners, but feel free to add your own.
 
 [[images/CL_Settings2.png]]
 [[images/CL_Settings.png]]

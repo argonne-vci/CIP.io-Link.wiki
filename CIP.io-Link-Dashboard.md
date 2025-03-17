@@ -250,13 +250,29 @@ The following is a list of the coumn headers and what they represent:
 
 ## Meters
 
-The Meters page, by default, is not fed any data (the meters show nothing). The page can be disabled in the CSMSM settings page.
+The Meters page, by default, is not fed any data (the meters show nothing). The page can be disabled in the CSMSM settings page. If the page is disabled in the settings, the tab icon on the left will not be displaed as it is in the following screenshot.
 
 If you wish to display meter information on this page, it is up to the end users to feed values to each component on the page from a custom page, most likely feeding it values read from MQTT or directly from the meters themselves (via Modbus?). More information on how to do this is in the custom configuration section of this wiki.
 
 [[images/CL_Meters3.png]]
 
 ## Settings
+
+This is the page where you can change some of the simple settings that the CSMS uses.
+
+The folowing is a list of the settings and what they do:
+
+| Setting | about |
+| --------- | -------- |
+| **Site** | |
+| Show Home Page Banner | Show or hide the banner on the home page |
+| Show Meters Page | SHow or hide the Meters Tab |
+| Banner URL | The location of the banner graphic to display |
+| Max Load Limit | Used by the defulat Smart Charge Management as a limit |
+| **EVSE** | |
+| Heartbeat Rate (seconds) | The value given to all EVSEs for their hearbeat rate |
+| Meter Value Sample Rate (seconds) | How often you wish Meter Values to be sent |
+| Free Vend Mode | Enables allowing all transactions on all EVSEs |
 
 [[images/CL_Settings.png]]
 

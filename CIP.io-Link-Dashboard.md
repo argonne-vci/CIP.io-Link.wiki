@@ -73,6 +73,8 @@ The following are the types that CIP.io-Link interprets:
 - XFC - eXtreme Fast Charger
 - SIM - Simulator
 
+The list can be sorted by some columns. Simply click the column header to sort by that column. Clicking the column header again will reverse the sort order.
+
 **NOTE:** **This is currently only used for display and sorting purposes and is not used to make any business logic in the CSMS.**
 
 ## Add/Update EVSE dialog
@@ -140,6 +142,8 @@ The Driver List has the following columns:
 
 [[images/CL_TagInfo.png]]
 
+The list can be sorted by some columns. Simply click the column header to sort by that column. Clicking the column header again will reverse the sort order.
+
 ### Add/Update TagInfo dialog
 
 This dialog is displayed for updating existing or adding a new Driver/TagId. The fields are as follows:
@@ -155,6 +159,22 @@ This dialog is displayed for updating existing or adding a new Driver/TagId. The
 
 ## Transactions
 
+This page shows a list of transactions that have occurred. The list is sorted by the most recent transaction first by default, but you can click on some of the column headers to sort by that column. The list is paged, so if you have more transactions than the "Items per page" setting at the bottom of the list, you will need to navigate using the < and > buttons at the bottom of the list to see the rest of the transactions.
+
+The search box at the top of the list allows you to filter the list of transactions based on the text you enter. The list of transactions is displayed below the search box.
+
+The Transactions List has the following columns:
+
+| column | about |
+| --------- | -------- |
+| Time | The time that the transaction started or ended |
+| command | "StartTransaction" or "StopTransaction" depending on if this is the start or end of a transaction |
+| TxId | The unique Transaction ID associated with this session |
+| EVSE | The EVSE that the transaction occurred on |
+| Conn | The port or connector that the transaction occurred on |
+| Meter | The meter value at the start or end of the transaction |
+| View | Clicking on this "eye" icon takes you to the transaction details dispaly |
+
 [[images/CL_Transactions.png]]
 [[images/CL_TransactionDetail.png]]
 
@@ -168,7 +188,7 @@ This dialog is displayed for updating existing or adding a new Driver/TagId. The
 
 ## Meters
 
-[[images/CL_Meters.png]]
+[[images/CL_Meters3.png]]
 
 ## Settings
 

@@ -10,6 +10,12 @@ You can get to the Node-Red editor by pointing your browser at:
 http://<host ip address>:1880
 ```
 
+### Architecture
+
+CIP.io-Link primarily consists of a container environment running Node-Red, a Node.js based flow editor, and a collection of Node-Red plugins. Other containers in the system are a timeseries database (InfluxDB2), an in memory database (Redis/Valkey), a graphical presentation app (Grafana), and a light weight MQTT broker (Mosquitto) used to publish and subscribe to messages. The Node-Red flows are the primary interface to the EVSEs and the other containers.
+
+[[images/CL_CIPio_Arch.png]]
+
 ## Adding Node-Red Flows
 
 In order to keep your local customization of CPI.io-Link separate from official repository updates, CIP.io-Link utilizes a 3rd party Node-Red plugin called [Flow Manager](https://www.npmjs.com/package/node-red-contrib-flow-manager). Flow manager breaks up the usual monolithic `flows.json` file into individual flow files that can be easily managed and updated.

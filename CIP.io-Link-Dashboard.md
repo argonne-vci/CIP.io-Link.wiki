@@ -224,7 +224,27 @@ The following is a list of the coumn headers and what they represent:
 
 [[images/CL_OCPPLog.png]]
 
+The OCPP Log messages are useful for debugging and troubleshooting issues with the EVSEs. The log will update whenever a new OCPP message arrives, so there is no need to refresh the page. If you are on the last page, the list of log items should follow with updates.
+
 ## EVSE Configuration
+
+This page allows you to see the OCPP configuration of the EVSE. There are a number of required (by OCPP) configuration parameters that each EVSE must have. In additional each EVSE OEM can add their own configuration parameters that are specific to the operation of their EVSE hardware. Each parameter can be either read-only or writable. The read-only parameters are displayed in a light grey color and are not editable.
+
+The first input box on the page allows you to select which EVSE you want to query for its configuration parameters. Keep in mind that only EVSEs which are "online" with the CSMS at the time will be valid options to pick from since the CSMS needs to pull the congiguration values from the EVSE.
+
+The next section is a grey "Actions" section. The only available action is to refresh the list. This will pull the configuration values from the EVSE and display them on the page.
+
+Next is the "search" box, which allows you to search the "key" values.
+
+The following is a list of the coumn headers and what they represent:
+
+| column | about |
+| --------- | -------- |
+| Key | The configuration key value |
+| Value | The value assigned to the key |
+| Edit | The pencil icon allows you to edit the key value. Read-Only keys will be grey crossed out pencils |
+
+**NOTE: All values are string values, regardless of if they are text, numbers, or boolean values**
 
 [[images/CL_EVSEConfig.png]]
 

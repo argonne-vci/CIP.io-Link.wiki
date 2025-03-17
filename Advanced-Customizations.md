@@ -73,9 +73,27 @@ There are several Node-Red global context that you can take advantage of in your
 [[images/CL_NR_Modbus_flows.png]]
 [[images/CL_NR_Modbustcp_Settings.png]]
 
-### Grafana
-
 ### MQTT
 
 [[images/CL_MQTT.png]]
+
+### Grafana
+
+[Grafana](https://grafana.com) is an open-source visualization and monitoring tool that helps you analyze and display data from various sources in real-time using interactive dashboards. It’s commonly used for observability, performance monitoring, and alerting in IT, DevOps, and IoT applications.
+
+You can get to the Grafana interface by pointing your bowser to:
+
+```
+http://<CIPio-Link Host IP>:3000
+```
+
+The first time you access Grafana, it will prompt you for a username and password. The default is "admin" / "admin". Grafana will immediately request that you change the password for the admin account.
+
+Once in the user interface,
+
+[[images/CL_Grafana_Setup1.png]]
+[[images/CL_Grafana_Setup2.png]]
+[[images/CL_Grafana_Setup3.png]]
+
+[[images/CL_Grafana.png]]
 

@@ -204,7 +204,7 @@ Next is the list of all the MeterValue messages that occurred while the transact
 
 Following the meter values is a set of graphs that display the meter values over time. The graphs are updated every 5 seconds.
 
-[[images/TransactionGraphs.png]]
+[[images/CL_TransactionGraphs.png]]
 
 ## OCPP Logs
 

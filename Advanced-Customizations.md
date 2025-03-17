@@ -89,10 +89,26 @@ http://<CIPio-Link Host IP>:3000
 
 The first time you access Grafana, it will prompt you for a username and password. The default is "admin" / "admin". Grafana will immediately request that you change the password for the admin account.
 
-Once in the user interface,
+Once in the user interface, go to the "Connections->Data Sources" page and select "Add data source"
 
 [[images/CL_Grafana_Setup1.png]]
+
+Select the "InfluxDB" data source to add it.
+
 [[images/CL_Grafana_Setup2.png]]
+
+Set the "HTTP->URL" to "<http://influx2:8086>"
+
+Turn off the "Basic Auth" toggle
+
+In the "Influx Details" section, change:
+
+- Organization to "cipio"
+- Token: (Copy and paste the INFLUX_TOKEN value from the CIP.io-Link root folder .env file )
+- Default Bucket to "OCPP" (or "Meters" or "ocpp_log")
+
+This should now give you access to the time-series data saved by CIP.io-Link that you can use to make Grafana dashboards.
+
 [[images/CL_Grafana_Setup3.png]]
 
 [[images/CL_Grafana.png]]

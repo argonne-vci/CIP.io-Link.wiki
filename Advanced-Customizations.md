@@ -12,9 +12,17 @@ http://<host ip address>:1880
 
 ### Architecture
 
-CIP.io-Link primarily consists of a container environment running Node-Red, a Node.js based flow editor, and a collection of Node-Red plugins. Other containers in the system are a timeseries database (InfluxDB2), an in memory database (Redis/Valkey), a graphical presentation app (Grafana), and a light weight MQTT broker (Mosquitto) used to publish and subscribe to messages. The Node-Red flows are the primary interface to the EVSEs and the other containers.
+CIP.io-Link primarily consists of a container environment running Node-Red, a Node.js based flow editor, and a collection of Node-Red plugins. Other containers in the system are a time-series database (InfluxDB2), an in memory database (Redis/Valkey), a graphical presentation app (Grafana), and a light weight MQTT broker (Mosquitto) used to publish and subscribe to messages. The Node-Red flows are the primary interface to the EVSEs and the other containers.
 
 [[images/CL_CIPio_Arch.png]]
+
+The CIP.io-Link setup/install collects information from the user regarding preferred user and password, CSMS port and path, etc. Those values are passed to the Node-Red container via environment variables. Most of the configuration nodes for various nodes such as the MQTT node or InfluxDB node allow credentials for connecting to their services via those environment variable. This allows the user to change the credentials without having to edit the Node-Red flows.
+
+For example, when configuring the MQTT server node, the credentials for the user and password are picked up by the environment variables `CIPIO_USER` and `CIPIO_PW`. The user can change the MQTT server credentials by changing the environment variables and restarting the Node-Red container. However, it is recommended that you just use the already defined servers such as "CIPio MQTT Broker" and InfluxDB "cipio.link", etc.
+
+[[images/CL_MQTT_Broker_Security.png]]
+
+You can find the environment variables passed into the Node-Red container by examining the "compose.yaml" file in the root of the CIP.io-Link folder
 
 ## Adding Node-Red Flows
 

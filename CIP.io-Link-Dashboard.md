@@ -278,4 +278,12 @@ The folowing is a list of the settings and what they do:
 
 ## Info
 
+The info page displays some information about the current CIP.io-Link installation.
+
+The about section has information about CIP.io-Link along with some useful links for both external websites and links to other application web interfaces that are part of CIP.io-Link such as the Docker management interface Portainer, and an advanced graphing tool, Grafana.
+
+Next is the Version section that shows you the verison of CIP.io-Link you are running. This is useful for troubleshooting and support.
+
+And last is the CSMS URL. This is a handy reference for the CSMS URL you will need to configure each EVSE with in order for it to connect to the CMSM. Please note that the IP address shown is a best guess from CIP.io-Link as to the open IP address your hardware has an intra/internet connection on. This may or may not be accurate and may represent one of may IP addresses assigned to your device.
+
 [[images/CL_Info.png]]

@@ -20,7 +20,7 @@ There is a "hamburger" menu in the upper left corner of the page that can be use
 
 This graph displays the current load for any current and recent past transactions. Each line on the graph represent an EVSE based on the connector/port that the transaction occurred on. The graph is updated every 5 seconds.
 
-[[images/CL_Home_Graph1.png]]
+[[images/CL_HomeGraph1.png]]
 
 ### The EVSE Map
 

@@ -84,12 +84,11 @@ Make sure you trigger or call this function node at some point in order to updat
 
 The following is a set of flows, including the above mentioned nodes to update `CSMS:Req_Map` that will override the `Heartbeat` request. Notice that `Link-In` node prior to the `Heartbeat Change` node has the name `My_HB` which corrosponds to the value in the `CSMS:Req_Map` global context.
 
-[[images/CL_NR_Inject_Update_Req_Map.png]]
+[[images/CL_NR_Override_HB.png]]
+[[images/CL_NR_HB_Override_Link_Out.png]]
+[[images/CL_NR_Override_Examples.png]]
 
 [[images/CL_NR_SCM_Algo.png]]
-[[images/CL_NR_HB_Override_Link_Out.png]]
-[[images/CL_NR_Override_HB.png]]
-[[images/CL_NR_Override_Examples.png]]
 
 ## Other Tools
 

@@ -60,6 +60,12 @@ There are several Node-Red global context that you can take advantage of in your
 
 ## Overriding OCPP Requests from the EVSEs
 
+There are a series of "Requests" that an EVSE can send to the CSMS. Some are simple, some more complicated. Each "Request" requires and answer back from the CSMS in the way of a "Response". CIP.io-Link has a default response for each of these requests, meaning you unless you want to handle them in a custom manner, you do not need to do anything.
+
+For example, the EVSE will periodically send in a "Heartbeat" request, letting the CSMS know that the EVSE is still "alive" and communicating with the CMSM. In response to a "Heartbeat" request, the CSMS will send back a reply (or response) that lets the EVSE know it got the request, plus a timestamp that the EVSE can use to synchronize its system time with the CSMS.
+
+If you wish to handle the "Heartbeat" request yourself, you need to let the CSMS know you are overriding the default response. You do this by adding an entry to the `CSMS:Req_Map` global context. The `CSMS:Req_Map` is a JavaScript Map object that contains the request name as the key and the name of the Node-Red `Link-In` node to handle the request as the value.
+
 [[images/CL_NR_SCM_Algo.png]]
 [[images/CL_NR_HB_Override_Link_Out.png]]
 [[images/CL_NR_JS_Update_Req_Map.png]]
@@ -111,5 +117,3 @@ In the "Influx Details" section, change:
 This should now give you access to the time-series data saved by CIP.io-Link that you can use to make Grafana dashboards.
 
 [[images/CL_Grafana_Setup3.png]]
-
-[[images/CL_Grafana.png]]

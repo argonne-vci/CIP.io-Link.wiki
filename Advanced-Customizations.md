@@ -92,7 +92,7 @@ Note that the `Link-Out` node MUST be set to mode "Return to calling node" in or
 
 So, basically, a `Request Override` consists of the following:
 
-- Add the target `Link-In` to and overridden function to the global `CSMS:Req_Map`
+- Add the target `Link-In` name and overridden function to the global `CSMS:Req_Map`
 - Start your flow with the named `Link-In` node
 - Add your custom code in the middle
 - End your custom flow with a `Link-Out` node set to mode `Return to calling node`
@@ -114,9 +114,9 @@ So, basically, a `Request Override` consists of the following:
 
 In addition, if you wish to override just the built in "Smart Charge Management" algorithm, you and override "SCM".
 
-The following is the exported JSON for the Heartbeat example given above that can be imported into a new flow.
+### Example JSON Heartbeat override flows
 
-[[images/CL_NR_Override_Examples.png]]
+The following is the exported JSON for the Heartbeat example given above that can be imported into a new flow.
 
 ```javascript
 [
@@ -254,7 +254,69 @@ The following is the exported JSON for the Heartbeat example given above that ca
 ]
 ```
 
-[[images/CL_NR_SCM_Algo.png]]
+### More Examples
+
+It may be a good idea to take a look at the example flows at the bottom of the `CL_CSMS_Logic` flow tab to get an idea of some of the default Responses. You may also want to take a look at the "CMSM 1.6" subflow. This is where the actual flows live that do the default actions for OCPP Requests.
+
+[[images/CL_NR_Override_Examples.png]]
+
+Some thing to keep in mind:
+
+- The default "StatusNotificaton" invokes routines that call "SetChargingProfile" if the status is "pending" or "available". This limits the amperage that the EVSE can distrubute until the other Smart Charge Profile sets their limit. If you do not want this behavior you will need to override the "StatusNotification"
+- StartTransaction, StopTransaction, and Authorize all call the defined SCM function (or override)
+
+The following is the current javascript code that called to do balance load limiting smart charge management unless overridden:
+
+```javascript
+const currentTx = global.get("CSMS:SESSIONS") || []
+const loadLimit = global.get("SITE:LoadLimit")
+let adjustment = 1
+
+let potential = 0
+
+currentTx.forEach(function(sess) {
+    potential += sess.amps
+})
+
+if (potential > loadLimit){
+    // Calculate an adjustment %
+    adjustment = 1 - ((( (potential - loadLimit ) / potential ) * 100) / 100)
+}
+
+currentTx.forEach(function(sess) {
+    msg = {}
+    msg.payload = {
+        command: "SetChargingProfile",
+        cbId: sess.cbId,
+        data: {
+            connectorId: sess.connectorId,
+            csChargingProfiles: {
+              chargingProfileId: 1,
+              transactionId: sess.transactionId,
+              stackLevel: 1,
+              chargingProfilePurpose: "TxProfile",
+              chargingProfileKind: "Absolute",
+              chargingSchedule: {
+                startSchedule: new Date().toISOString(),
+                chargingRateUnit: "A",
+                chargingSchedulePeriod: [
+                    {
+                        startPeriod: 0,
+                        limit: sess.amps * adjustment,
+                        numberPhases: 1
+                    }
+                ]
+              }  
+            }
+        }
+    }
+    msg.potential = potential
+    msg.adjustment = adjustment
+    msg.loadLimit = loadLimit
+    node.send(msg)
+});
+
+```
 
 ## Other Tools
 

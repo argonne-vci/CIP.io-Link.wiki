@@ -85,7 +85,37 @@ Make sure you trigger or call this function node at some point in order to updat
 The following is a set of flows, including the above mentioned nodes to update `CSMS:Req_Map` that will override the `Heartbeat` request. Notice that `Link-In` node prior to the `Heartbeat Change` node has the name `My_HB` which corrosponds to the value in the `CSMS:Req_Map` global context.
 
 [[images/CL_NR_Override_HB.png]]
+
+Note that the `Link-Out` node MUST be set to mode "Return to calling node" in order for the CSMS to work properly. This is the case for any of the overrides you wish to do.
+
 [[images/CL_NR_HB_Override_Link_Out.png]]
+
+So, basically, a `Request Override` consists of the following:
+
+- Add the target `Link-In` to and overridden function to the global `CSMS:Req_Map`
+- Start your flow with the named `Link-In` node
+- Add your custom code in the middle
+- End your custom flow with a `Link-Out` node set to mode `Return to calling node`
+
+### List of OCPP Request that you can override
+
+| command |
+| ------- |
+| Heartbeat |
+| Authorize |
+| BootNotification |
+| StatusNotification |
+| StartTransaction |
+| StopTransaction |
+| MeterValues |
+| DiagnosticsStatusNotification |
+| FirmwareStatusNotification |
+| DataTransfer |
+
+In addition, if you wish to override just the built in "Smart Charge Management" algorithm, you and override "SCM".
+
+The following is the exported JSON for the Heartbeat example given above that can be imported into a new flow.
+
 [[images/CL_NR_Override_Examples.png]]
 
 ```javascript

@@ -6,7 +6,9 @@ This wiki documentation assumes you are familiar with such things as Node-Red fl
 
 You can get to the Node-Red editor by pointing your browser at:
 
-**http://<host ip address>:1880**
+```html
+http://<host ip address>:1880**
+```
 
 ### Architecture
 

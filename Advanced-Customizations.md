@@ -88,6 +88,142 @@ The following is a set of flows, including the above mentioned nodes to update `
 [[images/CL_NR_HB_Override_Link_Out.png]]
 [[images/CL_NR_Override_Examples.png]]
 
+```javascript
+[
+    {
+        "id": "f17dfa020227a2b2",
+        "type": "function",
+        "z": "b1b7a058b11c0e42",
+        "name": "Update Request Map",
+        "func": "let x = global.get(\"CSMS:Req_Map\")\n\nx.set(\"Heartbeat\", \"My_HB\")\nglobal.set(\"CSMS:Req_Map\",x)\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 260,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ce765a8efc824240",
+        "type": "inject",
+        "z": "b1b7a058b11c0e42",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 115,
+        "y": 80,
+        "wires": [
+            [
+                "f17dfa020227a2b2"
+            ]
+        ],
+        "l": false
+    },
+    {
+        "id": "08e2245402d1c22d",
+        "type": "link in",
+        "z": "b1b7a058b11c0e42",
+        "name": "My_HB",
+        "links": [],
+        "x": 115,
+        "y": 160,
+        "wires": [
+            [
+                "1cb993c798e9d469"
+            ]
+        ]
+    },
+    {
+        "id": "563a5df628249ea4",
+        "type": "link out",
+        "z": "b1b7a058b11c0e42",
+        "name": "link out 38",
+        "mode": "return",
+        "links": [],
+        "x": 385,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "d0442b95274fec7a",
+        "type": "debug",
+        "z": "b1b7a058b11c0e42",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 420,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "1cb993c798e9d469",
+        "type": "change",
+        "z": "b1b7a058b11c0e42",
+        "name": "Heartbeat",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{}",
+                "tot": "json"
+            },
+            {
+                "t": "set",
+                "p": "payload.currentTime",
+                "pt": "msg",
+                "to": "$now()",
+                "tot": "jsonata"
+            },
+            {
+                "t": "set",
+                "p": "ack",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 240,
+        "y": 160,
+        "wires": [
+            [
+                "563a5df628249ea4",
+                "d0442b95274fec7a"
+            ]
+        ]
+    }
+]
+```
+
 [[images/CL_NR_SCM_Algo.png]]
 
 ## Other Tools

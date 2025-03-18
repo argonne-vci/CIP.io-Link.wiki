@@ -105,6 +105,7 @@ In the "Influx Details" section, change:
 
 - Organization to "cipio"
 - Token: (Copy and paste the INFLUX_TOKEN value from the CIP.io-Link root folder .env file )
+  - Alternatively, you can create a new token in the InfluxDB UI itself to us instead
 - Default Bucket to "OCPP" (or "Meters" or "ocpp_log")
 
 This should now give you access to the time-series data saved by CIP.io-Link that you can use to make Grafana dashboards.

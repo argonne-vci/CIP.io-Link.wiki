@@ -66,9 +66,28 @@ For example, the EVSE will periodically send in a "Heartbeat" request, letting t
 
 If you wish to handle the "Heartbeat" request yourself, you need to let the CSMS know you are overriding the default response. You do this by adding an entry to the `CSMS:Req_Map` global context. The `CSMS:Req_Map` is a JavaScript Map object that contains the request name as the key and the name of the Node-Red `Link-In` node to handle the request as the value.
 
+Here is example of overriding the `Heartbeat` request:
+
+First, you will want to `inject` the name of the `Link-In` node and key request name you are overriding into the context menu. You can do this by adding a `function` node to the flow and adding the following code:
+
+```javascript
+let reqMap = global.get("CSMS:Req_Map");
+
+reqMap.set("Heartbeat", "My_HB")
+
+global.set("CSMS:Req_Map", reqMap);
+```
+
+[[images/CL_NR_JS_Update_Req_Map.png]]
+
+Make sure you trigger or call this function node at some point in order to update the `CMSM:Req_Map`. You can do this by adding a `inject` node to the flow and setting it to trigger the function node at startup.
+
+The following is a set of flows, including the above mentioned nodes to update `CSMS:Req_Map` that will override the `Heartbeat` request. Notice that `Link-In` node prior to the `Heartbeat Change` node has the name `My_HB` which corrosponds to the value in the `CSMS:Req_Map` global context.
+
+[[images/CL_NR_Inject_Update_Req_Map.png]]
+
 [[images/CL_NR_SCM_Algo.png]]
 [[images/CL_NR_HB_Override_Link_Out.png]]
-[[images/CL_NR_JS_Update_Req_Map.png]]
 [[images/CL_NR_Override_HB.png]]
 [[images/CL_NR_Override_Examples.png]]
 

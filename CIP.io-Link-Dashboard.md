@@ -2,9 +2,7 @@
 
 Once CIP.io-Link is installed and running, you can access the dashboard by navigating to the IP address of the server on port 1880. For example, if the server is running on 192.168.1.119, enter the following into your brower address bar:
 
-```
-http://192.168.1.119:1880/dashboard
-```
+**<http://192.168.1.119:1880/dashboard>**
 
 This will direct your browser to the home tab of the CIP.io-Link dashboard. From here, you can navigate to the various tabs of the dashboard by clicking on the tabs at the left of the page. The tabs are as follows:
 
@@ -276,9 +274,7 @@ The folowing is a list of the settings and what they do:
 :note: The Banner URL can either be a graphic file found locally in CIP.io-Link or a URL to a graphics file. You can save your own banner graphics files in the local folder and load it. The banner will be displayed at the top of the home page.
 WHen CIP.io-Link installs, it sets up a "public" folder in Node-Red that Node-Red can access. The folder is located:
 
-```
-CIP.io-Link/node-red/assets/
-```
+**CIP.io-Link/node-red/assets/**
 
 CIP.io-Link installs with 3 basic banners, but feel free to add your own.
 

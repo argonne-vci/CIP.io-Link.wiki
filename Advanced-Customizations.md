@@ -6,9 +6,7 @@ This wiki documentation assumes you are familiar with such things as Node-Red fl
 
 You can get to the Node-Red editor by pointing your browser at:
 
-```
-http://<host ip address>:1880
-```
+**http://<host ip address>:1880**
 
 ### Architecture
 
@@ -83,9 +81,7 @@ There are several Node-Red global context that you can take advantage of in your
 
 You can get to the Grafana interface by pointing your bowser to:
 
-```
-http://<CIPio-Link Host IP>:3000
-```
+**http://<CIPio-Link Host IP>:3000**
 
 The first time you access Grafana, it will prompt you for a username and password. The default is "admin" / "admin". Grafana will immediately request that you change the password for the admin account.
 
@@ -112,4 +108,3 @@ This should now give you access to the time-series data saved by CIP.io-Link tha
 [[images/CL_Grafana_Setup3.png]]
 
 [[images/CL_Grafana.png]]
-

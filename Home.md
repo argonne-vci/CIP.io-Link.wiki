@@ -38,7 +38,7 @@ CIP.io Link bridges the gap between research and real-world application, enablin
   - Track charging transactions and energy consumption
   - Employ charge management strategies to optimize energy use and prevent overloads
 
-### Core CIP.io Features  
+### Core CIP.io Link Features  
 
 - **Time-series database** for data storage and analysis  
 - **MQTT broker** for efficient site-level messaging  

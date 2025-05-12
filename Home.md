@@ -1,23 +1,23 @@
 
-# CIP.io-Link
+# CIP.io Link
 
-CIP.io-Link is a next-generation, user-friendly evolution of [CIP.io](https://github.com/Argonne-National-Laboratory/CIP.io), designed for **local site deployment** of energy management and EV charging solutions. Developed as part of the **EVs@Scale** initiative, funded by the **U.S. Department of Energy**, CIP.io-Link leverages **Commercial Off-The-Shelf (COTS) hardware** to provide a flexible and scalable platform for managing EV charging infrastructure.
+CIP.io Link is a next-generation, user-friendly evolution of [CIP.io](https://github.com/Argonne-National-Laboratory/CIP.io), designed for **local site deployment** of energy management and EV charging solutions. Developed as part of the **EVs@Scale** initiative, funded by the **U.S. Department of Energy**, CIP.io Link leverages **Commercial Off-The-Shelf (COTS) hardware** to provide a flexible and scalable platform for managing EV charging infrastructure.
 
-CIPio stands for Common Integration Platform. It is a set of open source applications working together in order to provide a basic way of communicating with each other and external hardware such as meters and services.
+CIP.io stands for Common Integration Platform. It is a set of open-source applications working together to provide a basic way of communicating with each other and external hardware, such as meters and services.
 
 Its main focus is to act as a easily deployable Charge Station Management System (CSMS) that exists locally on sites where EV charging is taking place. It is designed to be a research platform for site and campus-level energy controls.
 
 ## :link: Quick Links
 
-- [:link: Installation](https://github.com/Argonne-National-Laboratory/CIP.io-Link/wiki/Installation)
-- [:link: CIP.io-Link Dashboard](https://github.com/Argonne-National-Laboratory/CIP.io-Link/wiki/CIP.io-Link-Dashboard)
+- [:link: Installation](https://github.com/Argonne-VCI/CIP.io-Link/wiki/Installation)
+- [:link: CIP.io Link Dashboard](https://github.com/Argonne-VCI/CIP.io-Link/wiki/CIP.io-Link-Dashboard)
 - [:link: Advanced Customization]()
 
 ## :key: Key Features
 
 ### Open Source Software  
 
-CIP.io-Link is an **open-source** project, enabling broad community collaboration and extensibility.
+CIP.io Link is an **open-source** project, enabling broad community collaboration and extensibility.
 
 ### A Research-Driven, Deployment-Ready Platform
 
@@ -27,7 +27,7 @@ CIP.io-Link is an **open-source** project, enabling broad community collaboratio
 
 ### Vision
 
-CIPio Link bridges the gap between research and real-world application, enabling smoother adoption of modern energy management technologies at scale.
+CIP.io Link bridges the gap between research and real-world application, enabling smoother adoption of modern energy management technologies at scale.
 
 ### CSMS (Charge Station Management System)  
 
@@ -36,7 +36,7 @@ CIPio Link bridges the gap between research and real-world application, enabling
   - Manage multiple EV charging stations
   - Manage EV drivers and their charging sessions
   - Track charging transactions and energy consumption
-  - Employ charge manaaement strategies to optimize energy use and prevent overloads
+  - Employ charge management strategies to optimize energy use and prevent overloads
 
 ### Core CIP.io Features  
 
@@ -50,7 +50,7 @@ CIP.io-Link brings cutting-edge energy management tools into an **integrated, on
 
 By default, the CIP.io-Link installer installs the following:
 
-- Docker (if not already isntalled)
+- Docker (if not already installed)
 - The following containerized apps
   - Node-Red
     - [OCPP nodes](https://www.npmjs.com/package/node-red-contrib-ocpp)

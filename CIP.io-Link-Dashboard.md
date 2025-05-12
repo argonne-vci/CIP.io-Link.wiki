@@ -1,10 +1,10 @@
-# Navigating the CIP.io-Link Dashboard
+# Navigating the CIP.io Link Dashboard
 
-Once CIP.io-Link is installed and running, you can access the dashboard by navigating to the IP address of the server on port 1880. For example, if the server is running on 192.168.1.119, enter the following into your brower address bar:
+Once CIP.io Link is installed and running, you can access the dashboard by navigating to the IP address of the server on port 1880. For example, if the server is running on 192.168.1.119, enter the following into your brower address bar:
 
 **<http://192.168.1.119:1880/dashboard>**
 
-This will direct your browser to the home tab of the CIP.io-Link dashboard. From here, you can navigate to the various tabs of the dashboard by clicking on the tabs at the left of the page. The tabs are as follows:
+This will direct your browser to the home tab of the CIP.io Link dashboard. From here, you can navigate to the various tabs of the dashboard by clicking on the tabs at the left of the page. The tabs are as follows:
 
 ## Home
 
@@ -12,7 +12,7 @@ This is the dashboard home page. The layout is similar to other dashboards that 
 
 There is a "hamburger" menu in the upper left corner of the page that can be used to collapse or expand the labels of the tabs along the left hand side of the dashbord.
 
-At the top of the home page you'll see a banner. This banner can be disabled or customized with your own banner in the CIP.io-Link settings section.
+At the top of the home page you'll see a banner. This banner can be disabled or customized with your own banner in the CIP.io Link settings section.
 
 [[images/CL_Home2.png]]
 
@@ -24,7 +24,7 @@ This graph displays the current load for any current and recent past transaction
 
 ### The EVSE Map
 
-This map will display a marker to represent any EVSE that is configured with its coordinates. Doings so will allow you to see the location of the EVSE on the map. Clicking on the marker will display the EVSE information (name and location). The icon will be grey if the EVSE is precieved to be "offline", blue if it is communicating with CIP.io-Link, and show a vehickle icon if it is currently in use.
+This map will display a marker to represent any EVSE that is configured with its coordinates. Doings so will allow you to see the location of the EVSE on the map. Clicking on the marker will display the EVSE information (name and location). The icon will be grey if the EVSE is precieved to be "offline", blue if it is communicating with CIP.io Link, and show a vehickle icon if it is currently in use.
 
 [[images/CL_Map.png]]
 
@@ -45,7 +45,7 @@ Next is the list of EVSEs. The columns include:
 | column | about |
 | --------- | -------- |
 | ChargeBoxId | This is the name given to the EVSE. It must be unique and is used to identify the EVSE in the system. |
-| Type | This gives an indication of the type of EVSE. Defined types in CIP.io-Link are L1, L2, DCFC, XFC, and SIM |
+| Type | This gives an indication of the type of EVSE. Defined types in CIP.io Link are L1, L2, DCFC, XFC, and SIM |
 | Amps | This is the Amps (per connector) the EVSE is capable of |
 | Ports | The number of connectors / ports the EVSE has |
 | p/w | Indicates if the EVSE has a set password needed to connect to the CSMS |
@@ -63,7 +63,7 @@ Next is the list of EVSEs. The columns include:
 [[images/CL_EVSEs.png]]
 
 The "Types" column will try to interpret your entry and display it as a "pill" in that column.
-The following are the types that CIP.io-Link interprets:
+The following are the types that CIP.io Link interprets:
 
 - L1 - Level 1
 - L2 - Level 2
@@ -82,7 +82,7 @@ This dialog is displayed for updating existing or adding a new EVSE. The fields 
 | Field | Explaination |
 | -------- | -------- |
 | ChargeBox ID | This is the name given to the EVSE. It must be unique and is used to identify the EVSE in the system. |
-| Type | This gives an indication of the type of EVSE. Defined types in CIP.io-Link are L1, L2, DCFC, XFC, and SIM |
+| Type | This gives an indication of the type of EVSE. Defined types in CIP.io Link are L1, L2, DCFC, XFC, and SIM |
 | Connectors | The number of ports/connectors on this EVSE. |
 | Amperage | The number of Amps the EVSE is capable of. |
 | Password | If the EVSE requires a password to connect, enter it here. |
@@ -119,7 +119,7 @@ This dialog is accessible by clicking the square grid icon in the "Actions" colu
 
 This is the page where you configure the "driver" who are allowed to use the EVSEs. Actually, this is where you will be adding unique Tag IDs to the system. The Tag ID is the unique identifier that the EVSE will use to identify the driver. The Tag ID is typically an RFID card or key fob.
 
-In the case where you want to allow anyone to use the EVSE without a Tag ID, you can add a "default" driver. This driver will be used when the EVSE is set up in "free-vend" mode and will send the same Tag ID defined on the EVSE for every transaction. Unlike the option in the CIP.io-Link settings for "Free-Vend" mode, this will allow you to have a different Tag ID for each EVSE, and therefore some EVSEs can require Tag IDs, while others allow free vending.
+In the case where you want to allow anyone to use the EVSE without a Tag ID, you can add a "default" driver. This driver will be used when the EVSE is set up in "free-vend" mode and will send the same Tag ID defined on the EVSE for every transaction. Unlike the option in the CIP.io Link settings for "Free-Vend" mode, this will allow you to have a different Tag ID for each EVSE, and therefore some EVSEs can require Tag IDs, while others allow free vending.
 
 This page is similar to the EVSE page. At the top is a grey "Action" section with a refresh and "Add New" button. Next is a search box to filter the list of drivers. The list of drivers is displayed below the search box. Similarly there is a search box that allows you to filter the listed drivers/tags on name or Tag ID.
 
@@ -271,23 +271,23 @@ The folowing is a list of the settings and what they do:
 | Meter Value Sample Rate (seconds) | How often you wish Meter Values to be sent |
 | Free Vend Mode | Enables allowing all transactions on all EVSEs |
 
-:note: The Banner URL can either be a graphic file found locally in CIP.io-Link or a URL to a graphics file. You can save your own banner graphics files in the local folder and load it. The banner will be displayed at the top of the home page.
-WHen CIP.io-Link installs, it sets up a "public" folder in Node-Red that Node-Red can access. The folder is located:
+:note: The Banner URL can either be a graphic file found locally in CIP.io Link or a URL to a graphics file. You can save your own banner graphics files in the local folder and load it. The banner will be displayed at the top of the home page.
+WHen CIP.io Link installs, it sets up a "public" folder in Node-Red that Node-Red can access. The folder is located:
 
 **CIP.io-Link/node-red/assets/**
 
-CIP.io-Link installs with 3 basic banners, but feel free to add your own.
+CIP.io Link installs with 3 basic banners, but feel free to add your own.
 
 [[images/CL_Settings.png]]
 
 ## Info
 
-The info page displays some information about the current CIP.io-Link installation.
+The info page displays some information about the current CIP.io Link installation.
 
-The about section has information about CIP.io-Link along with some useful links for both external websites and links to other application web interfaces that are part of CIP.io-Link such as the Docker management interface Portainer, and an advanced graphing tool, Grafana.
+The about section has information about CIP.io Link along with some useful links for both external websites and links to other application web interfaces that are part of CIP.io Link such as the Docker management interface Portainer, and an advanced graphing tool, Grafana.
 
-Next is the Version section that shows you the verison of CIP.io-Link you are running. This is useful for troubleshooting and support.
+Next is the Version section that shows you the verison of CIP.io Link you are running. This is useful for troubleshooting and support.
 
-And last is the CSMS URL. This is a handy reference for the CSMS URL you will need to configure each EVSE with in order for it to connect to the CMSM. Please note that the IP address shown is a best guess from CIP.io-Link as to the open IP address your hardware has an intra/internet connection on. This may or may not be accurate and may represent one of may IP addresses assigned to your device.
+And last is the CSMS URL. This is a handy reference for the CSMS URL you will need to configure each EVSE with in order for it to connect to the CMSM. Please note that the IP address shown is a best guess from CIP.io Link as to the open IP address your hardware has an intra/internet connection on. This may or may not be accurate and may represent one of may IP addresses assigned to your device.
 
 [[images/CL_Info.png]]
